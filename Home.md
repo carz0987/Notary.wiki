@@ -89,23 +89,21 @@ Enter a question (e.g. “What were the key takeaways?”)
 The AI will answer only using your transcript & summary
 
 ### 📄 Output
-/output/note_summary.txt
+*/output/note_summary.txt*
 
-Contains the full transcript under “📝 Transcript:”
-
-Contains the GPT-generated summary under “📌 Summary:”
-
-Available for download after each run
+- Contains the full transcript under “📝 Transcript:”
+- Contains the GPT-generated summary under “📌 Summary:”
+- Available for download after each run
 
 ### 💡 Notes & Tips
-*MP3 Conversion:* All inputs are auto-converted to .mp3 via pydub for optimal API performance.
+**MP3 Conversion:** All inputs are auto-converted to .mp3 via pydub for optimal API performance.
 
-*Max File Size:* 25 MB (OpenAI API limit).
+**Max File Size:** 25 MB (OpenAI API limit).
 
-*Supported Formats:* .mp3, .wav, .mp4, .m4a, .webm.
+**Supported Formats:** .mp3, .wav, .mp4, .m4a, .webm.
 
 ### 🛠️ Troubleshooting
-*Model not found* → Ensure you use a valid model name (e.g. whisper-1 for transcription).
+**Model not found** → Ensure you use a valid model name (e.g. whisper-1 for transcription).
 
 ### 🧠 Powered By
 [openai](https://pypi.org/project/openai/)
