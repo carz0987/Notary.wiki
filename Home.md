@@ -27,7 +27,8 @@ It combines the power of:
 ```bash
 git clone https://github.com/yourusername/notary.git
 cd notary
-2. Set Up a Virtual Environment
+``` 
+### 2. Set Up a Virtual Environment
 bash
 Copy
 Edit
