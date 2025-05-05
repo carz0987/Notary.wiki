@@ -65,7 +65,7 @@ http://127.0.0.1:7860
 Use your browser to interact.
 
 ### 🎛 Usage Guide
-Tab 1: “🎤 Record Audio”
+**Tab 1:** “🎤 Record Audio”
 Click Record from your microphone
 
 Click Stop when you’re done
@@ -74,14 +74,14 @@ Hit Transcribe & Summarize
 
 View the summary and download the full notes file
 
-Tab 2: “📁 Upload File”
+**Tab 2:** “📁 Upload File”
 Upload a supported file (.mp3, .wav, .mp4, .m4a, .webm)
 
 Hit Transcribe & Summarize
 
 View the summary and download the full notes file
 
-Tab 3: “💬 Ask Your Notes”
+**Tab 3:** “💬 Ask Your Notes”
 After summarizing, go to Ask Your Notes
 
 Enter a question (e.g. “What were the key takeaways?”)
@@ -98,14 +98,14 @@ Contains the GPT-generated summary under “📌 Summary:”
 Available for download after each run
 
 ### 💡 Notes & Tips
-MP3 Conversion: All inputs are auto-converted to .mp3 via pydub + ffmpeg for optimal API performance.
+*MP3 Conversion:* All inputs are auto-converted to .mp3 via pydub for optimal API performance.
 
-Max File Size: 25 MB (OpenAI API limit).
+*Max File Size:* 25 MB (OpenAI API limit).
 
-Supported Formats: .mp3, .wav, .mp4, .m4a, .webm.
+*Supported Formats:* .mp3, .wav, .mp4, .m4a, .webm.
 
 ### 🛠️ Troubleshooting
-Model not found → Ensure you use a valid model name (e.g. whisper-1 for transcription).
+*Model not found* → Ensure you use a valid model name (e.g. whisper-1 for transcription).
 
 ### 🧠 Powered By
 [openai](https://pypi.org/project/openai/)
