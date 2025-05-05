@@ -62,34 +62,34 @@ Use your browser to interact.
 
 ### 🎛 Usage Guide
 **Tab 1:** “🎤 Record Audio”
-Click Record from your microphone
+Click Record from your microphone.
 
-Click Stop when you’re done
+Click Stop when you’re done.
 
-Hit Transcribe & Summarize
+Hit Transcribe & Summarize.
 
-View the summary and download the full notes file
+View the summary and download the full notes file.
 
 **Tab 2:** “📁 Upload File”
 Upload a supported file (.mp3, .wav, .mp4, .m4a, .webm)
 
-Hit Transcribe & Summarize
+Hit Transcribe & Summarize.
 
-View the summary and download the full notes file
+View the summary and download the full notes file.
 
 **Tab 3:** “💬 Ask Your Notes”
-After summarizing, go to Ask Your Notes
+After summarizing, go to Ask Your Notes.
 
-Enter a question (e.g. “What were the key takeaways?”)
+Enter a question (e.g. “What were the key takeaways?”).
 
-The AI will answer only using your transcript & summary
+The AI will answer only using your transcript & summary.
 
 ### 📄 Output
 */output/note_summary.txt*
 
 - Contains the full transcript under “📝 Transcript:”
 - Contains the GPT-generated summary under “📌 Summary:”
-- Available for download after each run
+- Available for download after each run.
 
 ### 💡 Notes & Tips
 **MP3 Conversion:** All inputs are auto-converted to .mp3 via pydub for optimal API performance.
