@@ -24,7 +24,7 @@ Built with:
 
 ### 1. Install The Repo
 
-Click on the green "<> Code" button, then click "Download as ZIP". Extract the contents, then open up your VSCode and open the folder.
+Click on the green "<> Code" button, then click "Download ZIP". Extract the contents, then open up your VSCode and open the folder.
 
 ### 2. Set Up a Virtual Environment
 ```bash
