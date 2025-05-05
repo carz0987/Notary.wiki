@@ -52,7 +52,6 @@ set OPENAI_API_KEY=your-api-key      # Windows
 From the project root:
 
 ```bash
-cd ui
 python app.py
 ```
 
