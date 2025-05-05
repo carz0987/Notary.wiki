@@ -1,129 +1,116 @@
-# 📝 Notary
+# Notary
 
-**Notary** is a local AI assistant that turns your recorded or uploaded audio into clean, professional notes — right from your browser.
+**Notary** is a lightweight, open-source AI assistant that turns recorded or uploaded audio/video into professional summaries and transcripts — all in your browser.
 
-It combines the power of:
-- 🧠 OpenAI Whisper for transcription
-- 📌 GPT-4o for summarization and Q&A
-- 🌐 Gradio for an easy-to-use web interface
+Built with:
+- 🎧 OpenAI Whisper for transcription  
+- 🧠 GPT (gpt-4o) for summarization and Q&A  
+- 🌐 Gradio for a simple, elegant Web UI  
 
 ---
 
 ## 🚀 Features
 
-- 🎙️ Record audio or upload existing `.mp3`, `.wav`, `.mp4`, `.m4a`, or `.webm`
-- 🔄 Automatic audio conversion to `.mp3` for consistent performance
-- 📝 Full-text transcription via Whisper
-- 📌 Clean, bullet-point summaries via GPT
-- 💬 Ask questions about your notes (AI assistant answers based only on transcript + summary)
-- ⬇️ Download transcript + summary as `.txt`
-- 🛡️ Local and privacy-friendly — nothing is stored online
+- 🎙️ **Record or upload** audio/video files (supports `.mp3`, `.wav`, `.mp4`, etc.)  
+- 📝 **Automatic transcription** with Whisper  
+- 📌 **Clean bullet-point summaries** using GPT  
+- 💬 **Built-in AI companion** to answer questions based only on the notes  
+- ⬇️ **Downloadable** `.txt` file with both transcript & summary  
+- 🔒 Local, private, and OpenAI key-controlled  
 
 ---
 
 ## ⚙️ Installation
 
-### 1. Clone the Repository
+### 1. Clone the Repo
+
 ```bash
 git clone https://github.com/yourusername/notary.git
 cd notary
-``` 
+```
+
 ### 2. Set Up a Virtual Environment
-bash
-Copy
-Edit
+```bash
 python -m venv venv
-source venv/bin/activate      # Windows: venv\Scripts\activate
-3. Install Requirements
-bash
-Copy
-Edit
+source venv/bin/activate      # On Windows: venv\Scripts\activate
+```
+
+### 3. Install Requirements
+```bash
 pip install -r requirements.txt
-4. Set Your OpenAI API Key
-Either create a .env file or set it in your terminal:
+```
 
-bash
-Copy
-Edit
-# macOS/Linux
-export OPENAI_API_KEY=your-api-key
+### 4. Set Your OpenAI API Key
+Create a .env or export it in your shell:
+```bash
+export OPENAI_API_KEY=your-api-key   # macOS/Linux
+set OPENAI_API_KEY=your-api-key      # Windows
+```
+💡 Get your key at https://platform.openai.com/account/api-keys
 
-# Windows CMD
-set OPENAI_API_KEY=your-api-key
-🔑 Get your key here: https://platform.openai.com/account/api-keys
+### ▶️ Running the App
+From the project root:
 
-▶️ Running Notary
-bash
-Copy
-Edit
+```bash
 cd ui
 python app.py
-The app will open in your default browser or be available at:
+```
 
-cpp
-Copy
-Edit
+This will launch the Gradio interface at:
+
+```cpp
 http://127.0.0.1:7860
-🧭 Interface Guide
-🎤 Tab 1: Record Audio
-Click to record using your microphone
+```
 
-Click Transcribe & Summarize
+Use your browser to interact.
 
-View the summary and download full notes
+### 🎛 Usage Guide
+Tab 1: “🎤 Record Audio”
+Click Record from your microphone
 
-📁 Tab 2: Upload File
-Upload an .mp3, .wav, .mp4, etc.
+Click Stop when you’re done
 
-Click Transcribe & Summarize
+Hit Transcribe & Summarize
 
-View summary and download notes
+View the summary and download the full notes file
 
-💬 Tab 3: Ask Your Notes
-Ask questions about your notes
+Tab 2: “📁 Upload File”
+Upload a supported file (.mp3, .wav, .mp4, .m4a, .webm)
 
-The AI will only answer using the transcript and summary
+Hit Transcribe & Summarize
 
-💡 Notes
-All files are converted to .mp3 before processing (using pydub + ffmpeg)
+View the summary and download the full notes file
 
-Transcription is performed by OpenAI Whisper (whisper-1)
+Tab 3: “💬 Ask Your Notes”
+After summarizing, go to Ask Your Notes
 
-Summarization and Q&A are powered by gpt-4o
+Enter a question (e.g. “What were the key takeaways?”)
 
-Max input size is 25 MB (OpenAI file limit)
+The AI will answer only using your transcript & summary
 
-🧪 Output
-A note_summary.txt file is created in /output/
+### 📄 Output
+/output/note_summary.txt
 
-Includes:
+Contains the full transcript under “📝 Transcript:”
 
-Full transcript
+Contains the GPT-generated summary under “📌 Summary:”
 
-Bullet-point summary
+Available for download after each run
 
-Automatically downloadable from the interface
+### 💡 Notes & Tips
+MP3 Conversion: All inputs are auto-converted to .mp3 via pydub + ffmpeg for optimal API performance.
 
-🛠 Requirements
-Python 3.8+
+Max File Size: 25 MB (OpenAI API limit).
 
-openai, gradio, pydub
+Supported Formats: .mp3, .wav, .mp4, .m4a, .webm.
 
-FFmpeg installed and available in your system path
+### 🛠️ Troubleshooting
+Model not found → Ensure you use a valid model name (e.g. whisper-1 for transcription).
 
-Install FFmpeg:
+### 🧠 Powered By
+[openai](https://pypi.org/project/openai/)
 
-macOS: brew install ffmpeg
+[gradio](https://www.gradio.app/)
 
-Ubuntu: sudo apt install ffmpeg
+[pydub](https://pydub.com/)
 
-Windows: Download and add to PATH
-
-🧠 Powered By
-OpenAI Whisper
-
-OpenAI GPT-4o
-
-Gradio
-
-Pydub
