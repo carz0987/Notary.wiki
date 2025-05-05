@@ -22,12 +22,9 @@ Built with:
 
 ## ⚙️ Installation
 
-### 1. Clone the Repo
+### 1. Install The Repo
 
-```bash
-git clone https://github.com/carz0987/Notary.git
-cd notary
-```
+Click on the green "Download" button, then click "Download as ZIP". Extract the contents, then open up your VSCode and open the folder.
 
 ### 2. Set Up a Virtual Environment
 ```bash
