@@ -25,7 +25,7 @@ Built with:
 ### 1. Clone the Repo
 
 ```bash
-git clone https://github.com/yourusername/notary.git
+git clone https://github.com/carz0987/Notary.git
 cd notary
 ```
 
