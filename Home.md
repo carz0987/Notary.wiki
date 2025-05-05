@@ -1,33 +1,29 @@
-# 📝 AI Note Assistant
+# 📝 Notary
 
-The **AI Note Assistant** is a voice-enabled transcription and summarization tool. It lets you record or upload audio/video files, transcribe them using OpenAI Whisper, summarize the content using GPT-4o, and ask questions directly based on your notes.
+**Notary** is a lightweight, open-source AI assistant that turns recorded or uploaded audio/video into professional summaries and transcripts — all in your browser.
 
----
-
-## ✅ Features
-
-- 🎤 Record audio using your microphone
-- 📁 Upload `.mp3`, `.wav`, `.mp4`, `.m4a`, or `.webm` files
-- 🔄 Converts all files to `.mp3` for consistent Whisper transcription
-- 📝 Auto-transcribes and summarizes speech using OpenAI APIs
-- 💬 Built-in AI companion for asking questions about your transcript
-- ⬇️ Downloadable `.txt` file containing both the transcript and summary
+Built with:
+- 🎧 OpenAI Whisper for transcription  
+- 🧠 GPT (gpt-4o) for summarization and Q&A  
+- 🌐 Gradio for a simple, elegant Web UI  
 
 ---
 
-## 🧰 Requirements
+## 🚀 Features
 
-- Python 3.8+
-- [ffmpeg](https://ffmpeg.org/download.html) (must be installed and added to PATH)
-- An [OpenAI API key](https://platform.openai.com/account/api-keys)
+- 🎙️ **Record or upload** audio/video files (supports `.mp3`, `.wav`, `.mp4`, etc.)
+- 📝 **Automatic transcription** with Whisper
+- 📌 **Clean bullet-point summaries** using GPT
+- 💬 **Built-in AI companion** to answer questions based only on the notes
+- ⬇️ Downloadable `.txt` file with both transcript & summary
+- 🔒 Local, private, and OpenAI key-controlled
 
 ---
 
-## 📦 Installation
+## ⚙️ Installation
+
+### 1. Clone the Repo
 
 ```bash
-git clone https://github.com/your-username/ai-note-assistant.git
-cd ai-note-assistant
-python -m venv venv
-source venv/bin/activate  # or venv\Scripts\activate on Windows
-pip install -r requirements.txt
+git clone https://github.com/yourusername/notary.git
+cd notary
